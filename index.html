@@ -1,595 +1,431 @@
 <!DOCTYPE html>
 <html lang="ko">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>ACCUMEDI - 홈케어 의료기기 전문 브랜드</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACCUMEDI - 홈케어 의료기기 전문 브랜드</title>
+  <meta name="description" content="아큐메디는 다양한 홈케어 기기를 전문으로 취급하는 브랜드입니다. 본사: 전남광주통합특별시 동구 천변우로 453 4층 413호 | 대표번호: 062-233-6015 | 이메일: thhealthcare@naver.com">
+  <meta name="keywords" content="아큐메디, 의료기기, 도플러, 산소포화도, 비강 흡인기, 가려움 완화기, 홈케어, 건강, 병원, 가정용">
+  <meta name="author" content="아큐메디">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="0UGIN-4-UxQ22XoXpMqVQQr8Ns0h8XXDVIXI4RViAiE">
+  <meta name="naver-site-verification" content="5f89413e9061dea6f49cbcc24a789e140c256de3">
+  <link rel="canonical" href="https://thhealthcare.co.kr/">
 
-        <!-- SEO 핵심 메타태그 -->
-        <meta name="description" content="아큐메디는 다양한 홈케어 기기를 전문으로 취급하는 브랜드입니다. 본사: 전남광주통합특별시 동구 천변우로 453 4층 413호 | 대표번호: 062-233-6015 | 이메일: thhealthcare@naver.com">
-        <meta name="keywords" content="아큐메디, 의료기기, 도플러, 산소포화도, 비강 흡인기, 가려움 완화기, 홈케어, 건강, 병원, 가정용">
-        <meta name="author" content="아큐메디">
-        <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thhealthcare.co.kr/">
+  <meta property="og:title" content="아큐메디 - 홈케어 의료기기 전문 브랜드">
+  <meta property="og:description" content="도플러, 흡입기, 산소포화도 측정기, 비강 흡인기, 가려움 완화기 등 가정용 의료기기 전문 브랜드 | TEL: 062-233-6015">
+  <meta property="og:image" content="https://thhealthcare.co.kr/img/logo.png">
 
-        <!-- Open Graph (SNS 공유 시 정보) -->
-        <meta property="og:title" content="아큐메디 - 홈케어 의료기기 전문 브랜드">
-        <meta property="og:description" content="도플러, 흡입기, 산소포화도 측정기, 비강 흡인기, 가려움 완화기 등 가정용 의료기기 전문 브랜드 | TEL: 062-233-6015">
-        <meta property="og:image" content="https://thhealthcare.co.kr///img/logo.png">
-        <meta property="og:url" content="https://thhealthcare.co.kr/">
-        <meta property="og:type" content="website">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
 
-
-        <link rel="canonical" href="https://thhealthcare.co.kr/">
-
-        
-        <!-- 구글 서치콘솔 -->
-        <meta name="google-site-verification" content="0UGIN-4-UxQ22XoXpMqVQQr8Ns0h8XXDVIXI4RViAiE" />
-
-        <!-- 구조화 데이터 (Organization schema) -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "아큐메디",
-            "url": "https://thhealthcare.co.kr/",
-            "logo": "https://thhealthcare.co.kr//img/logo.png",
-            "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+82-62-233-6015",
-            "contactType": "customer service",
-            "areaServed": "KR",
-            "availableLanguage": ["Korean"]
-            },
-            "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "전남광주통합특별시 동구 천변우로 453 4층 413호",
-            "addressCountry": "KR"
-            }
-        }
-        </script>
-
-        <!-- CSS 및 JS 연결 -->
-        <link rel="stylesheet" href="css/style.css" />
-        <script src="js/jquery-1.12.4.min.js"></script>
-        <script src="js/common.js"></script>
-        <script src="js/slide.js"></script>
-
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </head>
-    <body>
-    <!-- 시작 -->
-    <div id="wrap">
-        <div class="chat">
-            <div class="chat1">
-                <li><a href="./">홈케어 전문 브랜드 <span>ACCUMEDI</span></a></li>
-            </div>
-        </div>
+  <!-- ===== 상단 안내 바 ===== -->
+  <div class="topbar">
+    <div class="container">
+      <span>홈케어 전문 브랜드 ACCUMEDI</span>
+      <span class="top-contact">
+        <a href="tel:0622336015"><i class="fa-solid fa-phone"></i> 062-233-6015</a>
+        <a href="mailto:thhealthcare@naver.com"><i class="fa-regular fa-envelope"></i> thhealthcare@naver.com</a>
+      </span>
     </div>
-    <!-- 끝 -->
+  </div>
 
-     <div id="admin-logout" style="
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        z-index: 9999;
-        display: none;">
-        <button id="logoutBtn">관리자 로그아웃</button>
-    </div>
+  <!-- ===== 헤더 / 내비게이션 ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container bar">
+      <a class="logo" href="#home" aria-label="아큐메디 홈"><img src="img/logo.png" alt="LOGO"></a>
 
-    <!-- 헤더 시작 -->
-    <header>
-        <div class="logo-wrapper">
-           <a href="./"><img class="logo" src="img/logo.png" alt="LOGO" /></a> 
-        </div>
-    </header>
-    <!-- 헤더 끝 -->
-
-    <!-- 메뉴 시작 -->
-    <nav class="menu-pc">
+      <nav id="nav" aria-label="주 메뉴">
         <ul class="menu">
-            <li>
-                <a href="#">회사소개</a>
-                <ul class="submenu">
-                    <li><a href="about.html">회사소개</a></li>
-                    <li><a href="03_about.html">오시는길</a></li>
-                </ul>
-            </li>
-            <li>
-                <a href="#">제품소개</a>
-                <ul class="submenu">
-                    <li><a href="01_products.html">Fetal Doppler</a></li>
-                    <li><a href="02_products.html">Nebulizer</a></li>
-                    <li><a href="03_products.html">Pulse Oximeter</a></li>
-                    <li><a href="04_products.html">Nasal Aspirator</a></li>
-                    <li><a href="05_products.html">Insect Bite Healer</a></li>
-                    <li><a href="06_products.html">Wearable Digital Thermometer</a></li>
-                </ul>
-            </li>
-            <li>
-                <a href="partnership.html">B2B</a>
-            </li>
-            <li>
-                <a href="#">COMMUNITY</a>
-                <ul class="submenu">
-                    <li><a href="talk.html">Q&A</a></li>
-                    <li><a href="memo.html">자료실</a></li>
-                    <li><a href="notice.html">공지사항</a></li>
-                </ul>
-            </li>
+          <li class="has-sub">
+            <button class="menu-link" type="button" aria-expanded="false">회사소개 <i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="sub">
+              <li><a href="#about">회사소개</a></li>
+              <li><a href="#directions">오시는길</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button class="menu-link" type="button" aria-expanded="false">제품소개 <i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="sub">
+              <li><a href="#products" data-cat="doppler">Fetal Doppler</a></li>
+              <li><a href="#products" data-cat="nebulizer">Nebulizer</a></li>
+              <li><a href="#products" data-cat="oximeter">Pulse Oximeter</a></li>
+              <li><a href="#products" data-cat="aspirator">Nasal Aspirator</a></li>
+              <li><a href="#products" data-cat="itch">Insect Bite Healer</a></li>
+              <li><a href="#products" data-cat="thermo">Wearable Digital Thermometer</a></li>
+            </ul>
+          </li>
+          <li><a class="menu-link" href="#b2b">B2B</a></li>
+          <li class="has-sub">
+            <button class="menu-link" type="button" aria-expanded="false">COMMUNITY <i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="sub">
+              <li><a href="#community" data-board="qna">Q&amp;A</a></li>
+              <li><a href="#community" data-board="memo">자료실</a></li>
+              <li><a href="#community" data-board="notice">공지사항</a></li>
+            </ul>
+          </li>
         </ul>
-    </nav>
-    <!-- 메뉴 끝 -->
-     
-    <!-- 이미지 슬라이드 시작 -->
-    <div id="slide">
-            <a href="jaepum1.html"><img src="img/slide1.jpg" alt="슬라이드 이미지"></a>
-            <a href="jaepum4.html"><img src="img/slide2.jpg" alt="슬라이드 이미지"></a>
-            <a href="03_products.html"><img src="img/slide3.jpg" alt="슬라이드 이미지"></a>
-            <a href="03_products.html"><img src="img/slide4.jpg" alt="슬라이드 이미지"></a>
-            <button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
-            <button class="next"><i class="fa-solid fa-chevron-right"></i></button>
-            <div class="indicators">
-                <span data-index="0" class="active"></span>
-                <span data-index="1"></span>
-                <span data-index="2"></span>
-                <span data-index="3"></span>
-            </div>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <!-- 이미지 슬라이드 끝 -->
+  </header>
+  <div class="scrim" id="scrim"></div>
 
-    <div id="mobile-slide">
-        <a href="#"><img src="img/mobile-slide1.jpg" alt="슬라이드 이미지"></a>
-        <a href="#"><img src="img/mobile-slide2.jpg" alt="슬라이드 이미지"></a>
-        <a href="#"><img src="img/mobile-slide3.jpg" alt="슬라이드 이미지"></a>
-        <a href="#"><img src="img/mobile-slide4.jpg" alt="슬라이드 이미지"></a>
-        <div class="indicators">
-            <span data-index="0" class="active"></span>
-            <span data-index="1"></span>
-            <span data-index="2"></span>
-            <span data-index="3"></span>
-        </div>
-    </div>
+  <main id="main">
 
-     <!-- 중간 여백 시작-->
-     <div class="bb"><a href="#"></a></div>
-     <!-- 중간 여백 끝 -->
-
-   <!-- 콘텐츠 시작 -->
-    <div id="contents" class="tab-container">
-        <div class="tab-header">
-            <button class="tab-button active" onclick="openTab(event, 'notice-content', 'notice.html')">공지사항</button>
-            <button class="tab-button" onclick="openTab(event, 'memo-content', 'memo.html')">자료실</button>
-            
-            <a id="more-link" href="notice.html" class="more-link">더보기 +</a>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot"></span> HOME CARE MEDICAL DEVICE BRAND</p>
+          <h1>병원에 가지 않아도,<br><em>집에서 안전하고 간편하게</em></h1>
+          <p class="lead">아큐메디는 가정에서도 안전하고 간편하게 사용할 수 있는 의료기기를 전문적으로 공급하는 브랜드입니다. 환자분들이 병원 방문 없이도 스스로 건강을 관리할 수 있도록 돕고 있습니다.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#products">제품 둘러보기 <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-ghost" href="#b2b">B2B 문의</a>
+          </div>
+          <ul class="values" aria-label="핵심 가치">
+            <li><i class="fa-solid fa-shield-heart"></i> 안전성</li>
+            <li><i class="fa-solid fa-circle-check"></i> 신뢰성</li>
+            <li><i class="fa-solid fa-hand-holding-heart"></i> 편의성</li>
+          </ul>
         </div>
 
-        <div id="notice-content" class="tab-content active">
-            <ul class="notice-list">
-                </ul>
+        <div class="hero-visual hero-list" aria-label="제품 라인업">
+          <p class="hl-title">PRODUCT LINE-UP <span>제품군을 눌러 자세히 보기</span></p>
+          <a class="hl reveal" href="#products" data-cat="doppler">
+            <i class="fa-solid fa-baby"></i>
+            <span><b>Fetal Doppler</b>태아 도플러<em><b class="m">CONTEC10A</b></em></span>
+          </a>
+          <a class="hl reveal" href="#products" data-cat="nebulizer">
+            <i class="fa-solid fa-lungs"></i>
+            <span><b>Nebulizer</b>네블라이저, 흡입기<em><b class="m">NE-M02</b> · <b class="m">NE-M03</b></em></span>
+          </a>
+          <a class="hl reveal" href="#products" data-cat="oximeter">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span><b>Pulse Oximeter</b>산소포화도 측정기<em><b class="m">CMS50-PRO-B</b> · <b class="m">CMS50-PRO-W</b> · <b class="m">CMS50Q1-A</b> · <b class="m">CMS50Q1-T</b></em></span>
+          </a>
+          <a class="hl reveal" href="#products" data-cat="aspirator">
+            <i class="fa-solid fa-wind"></i>
+            <span><b>Nasal Aspirator</b>비강 흡인기<em><b class="m">ASP-402</b></em></span>
+          </a>
+          <a class="hl reveal" href="#products" data-cat="itch">
+            <i class="fa-solid fa-bug"></i>
+            <span><b>Insect Bite Healer</b>가려움 완화기<em><b class="m">IBR50</b></em></span>
+          </a>
+          <a class="hl reveal" href="#products" data-cat="thermo">
+            <i class="fa-solid fa-temperature-half"></i>
+            <span><b>Wearable Digital Thermometer</b>부착형 디지털 체온계<em><b class="m">T31</b> <u>허가 등록중</u></em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 공지사항 · 자료실 미리보기 ===== -->
+    <section class="section news" id="news">
+      <div class="container news-grid">
+        <div class="reveal">
+          <p class="eyebrow">NEWS &amp; DOCS</p>
+          <h2>공지사항 · 자료실</h2>
+          <a class="more" href="#community" data-board="notice">더보기 + </a>
+        </div>
+        <div class="news-card reveal">
+          <div class="tabs" role="tablist" id="newsTabs">
+            <button type="button" role="tab" class="on" data-news="notice">공지사항</button>
+            <button type="button" role="tab" data-news="memo">자료실</button>
+          </div>
+          <ul class="news-list" id="newsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 제품소개 ===== -->
+    <section class="section products" id="products">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">PRODUCTS</p>
+          <h2>제품소개</h2>
+          <p class="sub-lead">가정에서 쓰는 의료기기, 아큐메디의 6가지 제품군을 만나보세요.</p>
+        </header>
+        <div class="cat-tabs reveal" id="catTabs" role="tablist" aria-label="제품군 선택"></div>
+        <div class="cat-intro" id="catIntro"></div>
+        <div class="p-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== 회사소개 ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">ABOUT US</p>
+          <h2>회사소개</h2>
+        </header>
+
+        <div class="about-intro reveal">
+          <h3>회사 개요</h3>
+          <p>아큐메디는 가정에서도 안전하고 간편하게 사용할 수 있는 의료기기를 전문적으로 공급하는 브랜드입니다.</p>
+          <p>저희는 환자분들이 병원 방문 없이도 스스로 건강을 관리할 수 있도록 돕고 있습니다.</p>
         </div>
 
-        <div id="memo-content" class="tab-content">
-            <ul class="memo-list">
-                </ul>
+        <div class="vision reveal">
+          <div>
+            <p class="eyebrow light">VISION</p>
+            <h3>비전과 목표</h3>
+          </div>
+          <p>아큐메디는 ‘안전성’, ‘신뢰성’, ‘편의성’을 핵심 가치로 삼아 가정용 의료기기 시장에서 선도적인 기업으로 성장하고 있습니다.<br>
+          앞으로도 고객 중심의 혁신적인 제품을 지속적으로 개발하여 더 많은 가정에서 손쉽게 사용할 수 있는 의료 환경을 만들어가겠습니다.</p>
         </div>
-    </div>
-    <!-- 콘텐츠 끝 --> 
+      </div>
+    </section>
 
-    <!-- 푸터 시작 -->
-    <footer>
-        <div class="footer_inner">   
-            <div class="footer_nav">
-                <div class="nav_col">
-                    <h3>아큐메디</h3>
-                    <ul>
-                        <li><a href="about.html">회사 소개</a></li>
-                        <li><a href="partnership.html">B2B</a></li>
-                    </ul>
-                </div>
-                <div class="nav_col">
-                    <h3>고객지원</h3>
-                    <ul>
-                        <li><a href="notice.html">공지사항</a></li>
-                        <li><a href="memo.html">자료실</a></li>
-                        <li><a href="talk.html">Q&A</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="flogo_info">
-                <div class="flogo">
-                    <a href="./" class="logo-link"><img src="img/flogo.png" alt="아큐메디 로고"></a>
-                </div> 
-            </div>
-            <div class="footer_contact">
-                <p>
-                    대표번호: <span class="n">062-233-6015</span> (평일 09:00 ~ 17:00 / 점심시간: 12:00 ~ 13:00) <br>
-                    이메일: thhealthcare@naver.com <br>
-                    주소: 전남광주통합특별시 동구 천변우로 453 (코밀빌딩) 4층 413호 <br>
-                    사업자등록번호: 139-86-02746  <br>
-                    통신판매업: 제 2025-광주동구-0282 호
-                </p>
-                <div class="policy_links">
-                    <a href="#" id="openModalBtn">개인정보처리방침</a>
-                </div>
-            </div>
+    <!-- ===== 오시는길 ===== -->
+    <section class="section directions" id="directions">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">LOCATION</p>
+          <h2>찾아오시는 길</h2>
+        </header>
+        <div class="dir-grid">
+          <div class="map reveal">
+            <iframe title="아큐메디 위치 지도" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d815.6460206131336!2d126.91687506965968!3d35.14205139829788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35718c82115ce01d%3A0xfc400c2b1754afc0!2z6rSR7KO86rSR7Jet7IucIOuPmeq1rCDsspzrs4DsmrDroZwgNDUz!5e0!3m2!1sko!2skr!4v1762490521105!5m2!1sko!2skr"></iframe>
+          </div>
+          <dl class="info-card reveal">
+            <div><dt><i class="fa-regular fa-building"></i> 브랜드명</dt><dd>아큐메디</dd></div>
+            <div><dt><i class="fa-solid fa-location-dot"></i> 주소</dt><dd>전남광주통합특별시 동구 천변우로 453 5층 508호</dd></div>
+            <div><dt><i class="fa-solid fa-phone"></i> TEL</dt><dd><a href="tel:0622336015">062-233-6015</a></dd></div>
+            <div><dt><i class="fa-regular fa-envelope"></i> E-MAIL</dt><dd><a href="mailto:thhealthcare@naver.com">thhealthcare@naver.com</a></dd></div>
+            <div><dt><i class="fa-regular fa-clock"></i> 운영 시간</dt><dd>평일 09:00 ~ 17:00 (점심 12:00 ~ 13:00)<br>주말·공휴일 휴무</dd></div>
+          </dl>
         </div>
-        <div class="footer_copyright">
-            &copy; 2025 아큐메디. All rights reserved.
+      </div>
+    </section>
+
+    <!-- ===== B2B ===== -->
+    <section class="section b2b" id="b2b">
+      <div class="container b2b-grid">
+        <div class="b2b-copy reveal">
+          <p class="eyebrow light">PARTNERSHIP</p>
+          <h2>B2B 문의</h2>
+          <p><span class="req">*</span> 표시되어 있는 란은 필수 입력란입니다.<br>제휴문의에 성실히 응답드리기 위해 아래 양식을 작성해주세요.</p>
+          <ul class="b2b-contact">
+            <li><i class="fa-solid fa-phone"></i> 062-233-6015</li>
+            <li><i class="fa-regular fa-envelope"></i> thhealthcare@naver.com</li>
+          </ul>
         </div>
-    </footer>
-    <!-- 푸터 끝 -->
+        <form class="form-card reveal" id="b2bForm" novalidate>
+          <fieldset>
+            <legend>사업자정보</legend>
+            <label><span>상호명 <b class="req">*</b></span><input name="company" type="text" required autocomplete="organization"></label>
+            <label><span>대표자명 <b class="req">*</b></span><input name="name" type="text" required autocomplete="name"></label>
+            <label><span>연락처 <b class="req">*</b></span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+            <label><span>문의 내용 <b class="req">*</b></span><textarea name="message" rows="5" required></textarea></label>
+          </fieldset>
+          <button class="btn btn-primary btn-block" type="submit">문의하기</button>
+        </form>
+      </div>
+    </section>
 
-    <!-- 제품 페이지 용 사이드 아이콘 -->
-    <div class="side-icon-box" style="display: none;">
-        <a href="#" class="btn-up">
-            <i class="fa-solid fa-circle-up"></i>
-            <span>위로 스크롤</span>
-        </a>
-        <a href="#" class="btn-down">
-            <i class="fa-solid fa-circle-down"></i>
-            <span>아래로 스크롤</span>
-        </a>
-    </div>
-
-
-    <!-- 모달창 시작 -->
-    <div id="privacyModal" class="modal">
-    <div class="modal-content">
-        <span class="close">&times;</span>
-        <div class="modal-body">
-         <h2>&lt;아큐메디&gt; 개인정보 처리방침</h2>
-        <p>
-            아큐메디 (이하 "회사") 는 이용자의 개인정보를 중요하게 생각하며, 『 개인정보 보호법 』을 준수하고 있습니다. <br>
-            본 개인정보 처리방침은 회사가 운영하는 홈페이지를 통해 수집하는 개인정보 및 처리방침을 안내하기 위하여 마련되었습니다. <br><br>
-
-            1. 수집하는 개인정보 항목 <br>
-            회사는 아래와 같은 항목을 수집할 수 있습니다. <br>
-            - 문의하기 및 B2B 제휴문의 시: 이름, 이메일, 문의 내용 <br>
-            - 서비스 이용과정에서 자동으로 생성되는 정보: 접속 IP, 쿠키, 방문 기록, 브라우저 정보 등 <br><br>
-
-
-            2. 개인정보의 수집 및 이용 목적 <br>
-            회사는 수집한 개인정보를 다음의 목적을 위해 사용합니다. <br>
-            - 이용자 문의 응대 및 답변 처리 <br>
-            - 제품/서비스 제안 및 파트너십 응대 <br>
-            - 홈페이지 운영의 통계 분석 (Google Analytics 등) <br> <br>
-
-            3. 개인정보 보유 및 이용 기간 <br>
-            회사는 개인정보 수집 및 이용 목적이 달성된 후에는 해당 정보를 지체 없이 파기합니다. <br>
-            단, 관련 법령에 따라 일정 기간 보관이 필요한 경우는 해당 기간 동안 보관합니다. <br>
-            - 소비자 불만 또는 분쟁처리에 관한 기록: 3년 (전자상거래법) <br><br>
-
-            4. 개인정보의 제3자 제공 <br>
-            회사는 이용자의 개인정보를 원칙적으로 외부에 제공하지 않습니다. <br>
-            다만, 아래의 경우에는 예외로 합니다. <br>
-            - 이용자가 사전에 동의한 경우 <br>
-            - 법령에 의거하거나 수사기관의 요청이 있는 경우 <br> <br>
-
-            5. 개인정보의 처리 위탁 <br>
-            회사는 서비스 향상을 위해 아래와 같이 개인정보 처리를 위탁할 수 있습니다. <br>
-            - Google Analytics (웹사이트 방문 분석) <br>
-            - Naver Search Advisor (사이트 통계) <br><br>
-
-            6. 쿠키의 설치/운영 및 거부 <br>
-            회사는 쿠키를 통해 이용자의 방문 기록을 분석합니다. 이용자는 웹 브라우저의 설정을 통해 쿠키 저장을 거부할 수 있습니다. <br><br>
-
-            7. 이용자의 권리 <br>
-            이용자는 언제든지 자신의 개인정보 열람, 정정, 삭제를 요청할 수 있습니다. 개인정보 관련 문의는 아래 이메일로 연락해 주시기 바랍니다. <br><br>
-
-            8. 개인정보 보호책임자 <br>
-            - 성명: 박준형 <br>
-            - 직책: 대표 <br><br>
-
-            9. 개인정보 보호 담당부서 및 문의처
-            - 부서명: 마케팅부 <br>
-            - 담당자: 임선혁 담당자 <br>
-            - 연락처: 062-233-6015 <br>
-            - 이메일: thhealthcare@naver.com <br><br>
-
-            10. 개인정보처리방침의 변경 <br>
-            이 개인정보처리방침은 법령 또는 회사 정책에 따라 변경될 수 있으며, 변경 시 홈페이지를 통해 공지합니다. <br><br>
-
-            - 시행일자: 2025년 7월 23일 - 
-        </p>
+    <!-- ===== COMMUNITY ===== -->
+    <section class="section community" id="community">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">COMMUNITY</p>
+          <h2>고객지원</h2>
+        </header>
+        <div class="board reveal">
+          <div class="tabs big" role="tablist" id="boardTabs">
+            <button type="button" role="tab" data-board-tab="qna" class="on"><i class="fa-regular fa-comments"></i> Q&amp;A</button>
+            <button type="button" role="tab" data-board-tab="memo"><i class="fa-solid fa-file-arrow-down"></i> 자료실</button>
+            <button type="button" role="tab" data-board-tab="notice"><i class="fa-solid fa-bullhorn"></i> 공지사항</button>
+          </div>
+          <div class="board-head">
+            <p id="boardDesc"></p>
+            <button class="btn btn-primary btn-sm" type="button" id="qnaWrite"><i class="fa-solid fa-pen"></i> 문의하기</button>
+          </div>
+          <div class="table-wrap" id="boardTable">
+            <table class="board-table">
+              <thead><tr><th>번호</th><th>제목</th><th>날짜</th><th>작성자</th></tr></thead>
+              <tbody id="boardBody"></tbody>
+            </table>
+          </div>
         </div>
-    </div>
-    </div>
-    <!-- 모달창 끝 -->
+      </div>
+    </section>
+  </main>
 
-    <!-- 모바일 메뉴 버튼 -->
-    <div class="menu-icon">
-        <a href="#"><i class="fa-solid fa-bars"></i></a>
-    </div>
-
-    <!-- 모바일 메뉴 -->
-    <div class="menu-mobile">
-        <button id="menu-close-btn" >&times;</button>
-        <ul class="m-menu">
-            <li><a href="./">홈</a></li>
-            <li><a href="about.html">회사소개</a></li>
-
-            <li class="has-sub">
-                <a href="#">제품소개 <span class="arrow">&#9662;</span></a>
-                <ul class="m-submenu">
-                    <li><a href="01_products.html">Fetal Doppler</a></li>
-                    <li><a href="02_products.html">Nebulizer</a></li>
-                    <li><a href="03_products.html">Pulse Oximeter</a></li>
-                    <li><a href="04_products.html">Nasal Aspirator</a></li>
-                    <li><a href="05_products.html">Insect Bite Healer</a></li>
-                    <li><a href="06_products.html">Wearable Digital Thermometer</a></li>
-                </ul>
-            </li>
-
-            <li><a href="partnership.html">B2B</a></li>
-
-            <li class="has-sub">
-                <a href="#">COMMUNITY <span class="arrow">&#9662;</span></a>
-                <ul class="m-submenu">
-                    <li><a href="talk.html">Q&A</a></li>
-                    <li><a href="memo.html">자료실</a></li>
-                    <li><a href="notice.html">공지사항</a></li>
-                </ul>
-            </li>
+  <!-- ===== 푸터 ===== -->
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div class="foot-brand">
+        <a href="#home"><img src="img/flogo.png" alt="아큐메디 로고"></a>
+        <address>
+          <p>대표번호: 062-233-6015 (평일 09:00 ~ 17:00 / 점심시간: 12:00 ~ 13:00)</p>
+          <p>이메일: thhealthcare@naver.com</p>
+          <p>주소: 전남광주통합특별시 동구 천변우로 453 (코밀빌딩) 5층 508호</p>
+          <p>사업자등록번호: 139-86-02746</p>
+          <p>통신판매업: 제 2025-광주동구-0282 호</p>
+        </address>
+      </div>
+      <div class="foot-links">
+        <h4>아큐메디</h4>
+        <ul>
+          <li><a href="#about">회사 소개</a></li>
+          <li><a href="#b2b">B2B</a></li>
         </ul>
+      </div>
+      <div class="foot-links">
+        <h4>고객지원</h4>
+        <ul>
+          <li><a href="#community" data-board="notice">공지사항</a></li>
+          <li><a href="#community" data-board="memo">자료실</a></li>
+          <li><a href="#community" data-board="qna">Q&amp;A</a></li>
+        </ul>
+      </div>
     </div>
+    <div class="container foot-bottom">
+      <button type="button" class="link-btn" id="openPrivacy">개인정보처리방침</button>
+      <p>© <span id="year">2025</span> 아큐메디. All rights reserved.</p>
+    </div>
+  </footer>
 
+  <!-- 위/아래 스크롤 -->
+  <div class="floaters" id="floaters">
+    <button type="button" id="toTop" aria-label="위로 스크롤"><i class="fa-solid fa-arrow-up"></i></button>
+    <button type="button" id="toBottom" aria-label="아래로 스크롤"><i class="fa-solid fa-arrow-down"></i></button>
+  </div>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!-- 관리자 로그인 로그아웃 스크립트 -->
-    <script>
-    document.addEventListener("DOMContentLoaded", function () {
-    const isAdmin = localStorage.getItem("isAdmin") === "true";
-    if (isAdmin) {
-        const logoutBtn = document.createElement("button");
-        logoutBtn.textContent = "관리자 로그아웃";
-        logoutBtn.style.position = "absolute";
-        logoutBtn.style.top = "10px";
-        logoutBtn.style.right = "10px";
-        document.body.appendChild(logoutBtn);
+  <!-- ===== 제품 상세 ===== -->
+  <dialog id="productDialog" class="dlg dlg-lg" aria-label="제품 상세">
+    <button class="dlg-x" type="button" data-close aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+    <div id="productBody"></div>
+  </dialog>
 
-        logoutBtn.addEventListener("click", () => {
-        localStorage.removeItem("isAdmin");
-        alert("로그아웃 되었습니다.");
-        location.href = "./";
-        });
-    }
-    });
-    </script>
+  <!-- ===== 구매처 선택 ===== -->
+  <dialog id="buyDialog" class="dlg dlg-sm" aria-label="구매처 선택">
+    <button class="dlg-x" type="button" data-close aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+    <div class="dlg-pad">
+      <h3>구매처 선택</h3>
+      <p class="muted">구매하실 쇼핑몰을 선택해주세요</p>
+      <div class="buy-list">
+        <a class="buy-btn coupang" id="buyCoupang" href="#" target="_blank" rel="noopener"><b>coupang</b> 쿠팡에서 구매</a>
+        <a class="buy-btn naver" id="buyNaver" href="#" target="_blank" rel="noopener"><b>N</b> 네이버 스토어에서 구매</a>
+      </div>
+    </div>
+  </dialog>
 
-    <script>
-        function openTab(evt, tabContentId, moreLinkUrl) {
-            var i, tabcontent, tabbuttons;
+  <!-- ===== 쿠키 수집 동의 (B2B) ===== -->
+  <dialog id="consentDialog" class="dlg dlg-sm" aria-label="쿠키 수집 동의">
+    <div class="dlg-pad">
+      <h3>쿠키 수집 동의</h3>
+      <p>아큐메디는 문의 접수 기록 관리 및 통계 분석을 위해 쿠키를 사용합니다.<br>쿠키 수집에 동의하셔야 문의 접수가 가능합니다.</p>
+      <p class="muted small">※ 쿠키 수집을 거절하실 경우, 문의 내용을 제출할 수 없습니다.</p>
+      <div class="dlg-actions">
+        <button class="btn btn-ghost" type="button" id="consentNo">거절하기</button>
+        <button class="btn btn-primary" type="button" id="consentYes">동의하기</button>
+      </div>
+    </div>
+  </dialog>
 
-            tabcontent = document.getElementsByClassName("tab-content");
-            for (i = 0; i < tabcontent.length; i++) {
-                tabcontent[i].classList.remove("active");
-                tabcontent[i].style.display = "none";
-            }
+  <!-- ===== Q&A 문의 ===== -->
+  <dialog id="qnaDialog" class="dlg dlg-md" aria-label="Q&A 문의하기">
+    <button class="dlg-x" type="button" data-close aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+    <form class="dlg-pad form-card flat" id="qnaForm" novalidate>
+      <h3>Q&amp;A 문의하기</h3>
+      <label><span>제목 <b class="req">*</b></span><input name="title" type="text" required></label>
+      <label><span>작성자 <b class="req">*</b></span><input name="author" type="text" required autocomplete="name"></label>
+      <label><span>연락처 또는 이메일 <b class="req">*</b></span><input name="contact" type="text" required></label>
+      <label><span>문의 내용 <b class="req">*</b></span><textarea name="message" rows="5" required></textarea></label>
+      <label class="check"><input type="checkbox" name="agree" required> <span>개인정보 처리방침에 동의합니다. (<button type="button" class="link-btn inline" data-privacy>보기</button>)</span></label>
+      <button class="btn btn-primary btn-block" type="submit">문의 보내기</button>
+    </form>
+  </dialog>
 
-            tabbuttons = document.getElementsByClassName("tab-button");
-            for (i = 0; i < tabbuttons.length; i++) {
-                tabbuttons[i].classList.remove("active");
-            }
+  <!-- ===== 게시글 보기 ===== -->
+  <dialog id="postDialog" class="dlg dlg-md" aria-label="게시글">
+    <button class="dlg-x" type="button" data-close aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+    <div class="dlg-pad" id="postBody"></div>
+  </dialog>
 
-            document.getElementById(tabContentId).style.display = "block";
-            document.getElementById(tabContentId).classList.add("active");
+  <!-- ===== 개인정보 처리방침 ===== -->
+  <dialog id="privacyDialog" class="dlg dlg-md" aria-label="개인정보 처리방침">
+    <button class="dlg-x" type="button" data-close aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+    <article class="dlg-pad policy">
+      <h3>&lt;아큐메디&gt; 개인정보 처리방침</h3>
+      <p>아큐메디 (이하 "회사") 는 이용자의 개인정보를 중요하게 생각하며, 『 개인정보 보호법 』을 준수하고 있습니다.<br>
+      본 개인정보 처리방침은 회사가 운영하는 홈페이지를 통해 수집하는 개인정보 및 처리방침을 안내하기 위하여 마련되었습니다.</p>
 
-            if (evt) {
-                evt.currentTarget.classList.add("active");
-            } else {
+      <h4>1. 수집하는 개인정보 항목</h4>
+      <p>회사는 아래와 같은 항목을 수집할 수 있습니다.</p>
+      <ul>
+        <li>문의하기 및 B2B 제휴문의 시: 이름, 이메일, 문의 내용</li>
+        <li>서비스 이용과정에서 자동으로 생성되는 정보: 접속 IP, 쿠키, 방문 기록, 브라우저 정보 등</li>
+      </ul>
 
-                const initialButton = document.querySelector('.tab-header .tab-button');
-                if (initialButton) {
-                    initialButton.classList.add("active");
-                }
-            }
+      <h4>2. 개인정보의 수집 및 이용 목적</h4>
+      <p>회사는 수집한 개인정보를 다음의 목적을 위해 사용합니다.</p>
+      <ul>
+        <li>이용자 문의 응대 및 답변 처리</li>
+        <li>제품/서비스 제안 및 파트너십 응대</li>
+        <li>홈페이지 운영의 통계 분석 (Google Analytics 등)</li>
+      </ul>
 
-            const moreLink = document.getElementById('more-link');
-            if (moreLink) {
-                moreLink.href = moreLinkUrl;
-            }
-        }
+      <h4>3. 개인정보 보유 및 이용 기간</h4>
+      <p>회사는 개인정보 수집 및 이용 목적이 달성된 후에는 해당 정보를 지체 없이 파기합니다.<br>
+      단, 관련 법령에 따라 일정 기간 보관이 필요한 경우는 해당 기간 동안 보관합니다.</p>
+      <ul><li>소비자 불만 또는 분쟁처리에 관한 기록: 3년 (전자상거래법)</li></ul>
 
-        document.addEventListener("DOMContentLoaded", function () {
-            const noticeList = document.querySelector(".notice-list");
-            let noticePosts = JSON.parse(localStorage.getItem('noticePosts') || '[]');
+      <h4>4. 개인정보의 제3자 제공</h4>
+      <p>회사는 이용자의 개인정보를 원칙적으로 외부에 제공하지 않습니다.<br>다만, 아래의 경우에는 예외로 합니다.</p>
+      <ul>
+        <li>이용자가 사전에 동의한 경우</li>
+        <li>법령에 의거하거나 수사기관의 요청이 있는 경우</li>
+      </ul>
 
-            noticePosts.sort((a, b) => {
-                const dateCompare = new Date(b.date) - new Date(a.date);
-                if (dateCompare !== 0) return dateCompare;
-                return b.id - a.id;
-            });
+      <h4>5. 개인정보의 처리 위탁</h4>
+      <p>회사는 서비스 향상을 위해 아래와 같이 개인정보 처리를 위탁할 수 있습니다.</p>
+      <ul>
+        <li>Google Analytics (웹사이트 방문 분석)</li>
+        <li>Naver Search Advisor (사이트 통계)</li>
+      </ul>
 
-            const latestNotices = noticePosts.slice(0, 4); 
-            noticeList.innerHTML = "";
+      <h4>6. 쿠키의 설치/운영 및 거부</h4>
+      <p>회사는 쿠키를 통해 이용자의 방문 기록을 분석합니다. 이용자는 웹 브라우저의 설정을 통해 쿠키 저장을 거부할 수 있습니다.</p>
 
-            latestNotices.forEach((item) => {
-                const li = document.createElement("li");
-                li.innerHTML = `
-                    <a href="notice_view.html?id=${item.id}">
-                        <span class="notice-title">${item.title}</span>
-                        <span class="notice-date">${item.date}</span>
-                    </a>
-                `;
-                noticeList.appendChild(li);
-            });
+      <h4>7. 이용자의 권리</h4>
+      <p>이용자는 언제든지 자신의 개인정보 열람, 정정, 삭제를 요청할 수 있습니다. 개인정보 관련 문의는 아래 이메일로 연락해 주시기 바랍니다.</p>
 
+      <h4>8. 개인정보 보호책임자</h4>
+      <ul><li>성명: 박준형</li><li>직책: 대표</li></ul>
 
-            const memoList = document.querySelector(".memo-list");
-            let memoPosts = JSON.parse(localStorage.getItem('memoPosts') || '[]');
+      <h4>9. 개인정보 보호 담당부서 및 문의처</h4>
+      <ul>
+        <li>부서명: 마케팅부</li>
+        <li>담당자: 임선혁 담당자</li>
+        <li>연락처: 062-233-6015</li>
+        <li>이메일: thhealthcare@naver.com</li>
+      </ul>
 
-
-            const fixedMemos = [
-                { id: 9001, title: "Fetal Doppler 제품 설명서", date: "2025.06.04", link: "download1.html" },
-                { id: 9002, title: "Nebulizer 제품 설명서", date: "2025.06.04", link: "download2.html" },
-                { id: 9003, title: "Pulse Oximeter 제품 설명서", date: "2025.06.04", link: "download3.html" }
-            ];
-
-            memoPosts.sort((a, b) => {
-                const dateCompare = new Date(b.date) - new Date(a.date);
-                if (dateCompare !== 0) return dateCompare;
-                return b.id - a.id;
-            });
-
-
-            const filteredMemos = memoPosts.filter(post =>
-                !fixedMemos.some(fixed => fixed.id === post.id)
-            );
-
-            const finalMemos = [...fixedMemos, ...filteredMemos.slice(0, 1)];
-
-            memoList.innerHTML = "";
-            finalMemos.forEach((item) => {
-                const li = document.createElement("li");
-                const url = item.link ? item.link : `memo_view.html?id=${item.id}`;
-
-                li.innerHTML = `
-                    <a href="${url}">
-                        <span class="memo-title">${item.title}</span>
-                        <span class="memo-date">${item.date}</span>
-                    </a>
-                `;
-                memoList.appendChild(li);
-            });
-
-
-            openTab(null, 'notice-content', 'notice.html');
-        });
-    </script>
-
-
-    
-    <!-- 모달 통합 스크립트 -->
-    <script>
-    document.addEventListener("DOMContentLoaded", function () {
-
-    const modal = document.getElementById("privacyModal");
-    const openBtn = document.getElementById("openModalBtn");
-    const closeBtn = document.querySelector(".close");
-
-    if (modal && openBtn && closeBtn) {
-
-        openBtn.onclick = function (e) {
-        e.preventDefault();
-        modal.style.display = "block";
-        modal.scrollTop = 0; 
-        document.body.classList.add("modal-open");
-        };
-
-        closeBtn.onclick = function () {
-        modal.style.display = "none";
-        document.body.classList.remove("modal-open");
-        };
-
-        window.onclick = function (event) {
-        if (event.target === modal) {
-            modal.style.display = "none";
-            document.body.classList.remove("modal-open");
-        }
-        };
-
-        modal.addEventListener("dragstart", e => e.preventDefault());
-        modal.addEventListener("copy", e => e.preventDefault());
-        modal.addEventListener("contextmenu", e => e.preventDefault());
-    }
-    });
-    </script>
-
-
-    <!-- 모바일 메뉴 오픈 스크립트 -->
-    <script>
-    document.addEventListener("DOMContentLoaded", function () {
-        const menuOpenBtn = document.querySelector(".menu-icon a");    
-        const menuCloseBtn = document.getElementById("menu-close-btn"); 
-        const mobileMenu = document.querySelector(".menu-mobile");  
-        const subMenus = document.querySelectorAll(".has-sub");        
-
-        mobileMenu.style.display = "none";
-
-        menuOpenBtn.addEventListener("click", function (e) {
-            e.preventDefault();
-            mobileMenu.style.display = "block";
-            document.body.style.overflow = "hidden"; 
-        });
-
-        menuCloseBtn.addEventListener("click", function () {
-            mobileMenu.style.display = "none";
-            document.body.style.overflow = ""; 
-            resetSubMenus();  
-        });
-
-        subMenus.forEach(menu => {
-            const btn = menu.querySelector("a");
-            const submenu = menu.querySelector(".m-submenu");
-
-            btn.addEventListener("click", function (e) {
-                e.preventDefault(); 
-
-                const isOpen = submenu.classList.contains("open");
-                
-                // 다른 열려있는 서브메뉴 닫기
-                document.querySelectorAll(".m-submenu.open").forEach(openMenu => {
-                    openMenu.classList.remove("open");
-                    openMenu.parentElement.classList.remove("open");
-                    openMenu.style.maxHeight = null; // 인라인 높이 초기화
-                });
-
-                if (!isOpen) {
-                    submenu.classList.add("open");
-                    menu.classList.add("open");
-                    // 실제 콘텐츠 높이만큼 동적으로 지정
-                    submenu.style.maxHeight = submenu.scrollHeight + "px";
-                } else {
-                    submenu.style.maxHeight = null;
-                }
-            });
-        });
-
-        function resetSubMenus() {
-            document.querySelectorAll(".m-submenu").forEach(submenu => {
-                submenu.classList.remove("open");
-                submenu.style.maxHeight = null; // 인라인 높이도 함께 초기화
-            });
-            document.querySelectorAll(".has-sub").forEach(menu => {
-                menu.classList.remove("open");
-            });
-        }
-    });
-    </script>
-
-    <!-- 우측 아이콘 스크립트 -->
-    <script>
-    document.addEventListener("DOMContentLoaded", function () {
-
-        const box = document.querySelector(".side-icon-box");
-
-        if (box) {
-            document.addEventListener("scroll", function () {
-                if (window.scrollY > 0) {
-                    box.classList.add("show");
-                } else {
-                    box.classList.remove("show");
-                }
-            });
-        }
-
-        const btnUp = document.querySelector(".btn-up");
-        if (btnUp) {
-            btnUp.addEventListener("click", function(e) {
-                e.preventDefault();
-                window.scrollTo({ top: 0, behavior: "smooth" });
-            });
-        }
-
-        const btnDown = document.querySelector(".btn-down");
-        if (btnDown) {
-            btnDown.addEventListener("click", function(e) {
-                e.preventDefault();
-                window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
-            });
-        }
-    });
-    </script>
-
+      <h4>10. 개인정보처리방침의 변경</h4>
+      <p>이 개인정보처리방침은 법령 또는 회사 정책에 따라 변경될 수 있으며, 변경 시 홈페이지를 통해 공지합니다.</p>
+      <p class="muted">- 시행일자: 2025년 7월 23일 -</p>
+    </article>
+  </dialog>
 </body>
 </html>
